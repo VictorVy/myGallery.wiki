@@ -1,6 +1,6 @@
 # myGallery
 
-A high school capstone project. For practice and experience!
+A high school capstone project, by Victor Yao. For practice and experience!
 
 Use this gallery application as a hub to manage your photos, videos, and audio locally. Provides easy tagging and filtered search functionality.
 
