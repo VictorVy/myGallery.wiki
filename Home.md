@@ -12,7 +12,7 @@ Use this gallery application as a hub to manage your photos, gifs, videos, and a
 
 Introduction to usage of the application.
 
-### Adding files 
+## Adding files 
 
 To get started, drag and drop your media into the center area, or press the `+` button.
 
