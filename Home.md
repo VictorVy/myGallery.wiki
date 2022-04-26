@@ -12,7 +12,7 @@ Use this gallery application as a hub to manage your photos, gifs, videos, and a
 
 Introduction to usage of the application.
 
-## Adding files 
+### Adding files 
 
 To get started, drag and drop your media into the center area, or press the `+` button.
 
@@ -90,7 +90,7 @@ Two themes currently exits: Light and Dark. Light is selected by default.
 
 This application was created with Java 8 and JavaFX 14, with SQLite 3 used for the database.
 
-#### Credits
+### Credits
 
 All icons are sourced from [Icons8](https://icons8.com/).
 
