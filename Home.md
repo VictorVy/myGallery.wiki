@@ -90,6 +90,9 @@ Two themes currently exits: Light and Dark. Light is selected by default.
 
 This application was created with Java 8 and JavaFX 14, with SQLite 3 used for the database.
 
+#### Credits
+
 All icons are sourced from [Icons8](https://icons8.com/).
 
-
+Gif encoding/decoding done with [gifsockets](https://github.com/videlalvaro/gifsockets). <br />
+Thumbnails created with [Thumbnailator](https://github.com/coobird/thumbnailator) and [JCodec](https://github.com/jcodec/jcodec).
