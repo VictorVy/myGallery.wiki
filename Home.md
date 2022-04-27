@@ -78,7 +78,7 @@ Press `apply` to apply your changes, or press `cancel` to exit.
 
 ><img src="https://user-images.githubusercontent.com/55715390/165202340-d896f773-a761-44ee-93b6-0b27d122285c.png" width="250" />
 
-Two themes currently exits: Light and Dark. Light is selected by default.
+Two themes currently exist: Light and Dark. Light is selected by default.
 
 ><img src="https://user-images.githubusercontent.com/55715390/165202615-ec70da18-4962-4dda-af2d-74f124d3c3b8.png" width="250" />
 ><img src="https://user-images.githubusercontent.com/55715390/165202755-03ebfef6-04fa-4513-82d8-6919d522aaa6.png" width="250" />
