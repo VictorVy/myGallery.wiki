@@ -6,6 +6,8 @@ Use this gallery application as a hub to manage your photos, gifs, videos, and a
 
 **Important: It is impossible to delete the file or compromise the original media through the program.**
 
+**Disclaimer: The program is _not_ signed with a code signing certificate. This may result in false positive antivirus alerts/actions. Sorry!**
+
 <br />
 
 ## How to use
