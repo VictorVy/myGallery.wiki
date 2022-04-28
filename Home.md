@@ -71,6 +71,13 @@ Searching and sorting is also available for tags.
 
 Remove tags with the `-` button or by right clicking.
 
+><img src="https://user-images.githubusercontent.com/55715390/165682887-cf72567b-3d8f-4c9a-a8bf-77f486cea2db.png" width="250" />
+
+Rename tags by double clicking on them or by right clicking.
+
+><img src="https://user-images.githubusercontent.com/55715390/165682956-f813815f-bdfe-4c2e-a6a7-4824ade86a11.png" width="250" />
+><img src="https://user-images.githubusercontent.com/55715390/165683015-f8c979f7-560b-4767-bcba-4d8d20f45c3f.png" width="250" />
+
 ### Preferences
 
 In the preferences window, you can customize the program's appearance. Select a font, font size, and a theme. <br />
