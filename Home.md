@@ -1,7 +1,5 @@
 # myGallery
 
-A high school capstone project, by Victor Yao. For practice and experience!
-
 Use this gallery application as a hub to manage your photos, gifs, videos, and audio locally. Provides easy tagging and filtered search functionality.
 
 **Important: It is impossible to delete the file or compromise the original media through the program.**
